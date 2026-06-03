@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Player - CodeAlpha</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="player-container">
+        <!-- تفاصيل الأغنية -->
+        <div class="song-details">
+            <h2 id="title">اسم الأغنية</h2>
+            <h3 id="artist">اسم الفنان</h3>
+        </div>
+
+        <!-- شريط التقدم -->
+        <div class="progress-container" id="progress-container">
+            <div class="progress" id="progress"></div>
+            <div class="duration-wrapper">
+                <span id="current-time">0:00</span>
+                <span id="duration">0:00</span>
+            </div>
+        </div>
+
+        <!-- أزرار التحكم -->
+        <div class="controls">
+            <button id="prev" title="السابق">⏮</button>
+            <button id="play" class="main-button" title="تشغيل">▶</button>
+            <button id="next" title="التالي">⏭</button>
+        </div>
+
+        <!-- التحكم بالصوت -->
+        <div class="volume-container">
+            <span>🔊</span>
+            <input type="range" id="volume" min="0" max="1" step="0.1" value="1">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
